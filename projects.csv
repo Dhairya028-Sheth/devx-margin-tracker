@@ -1,0 +1,9 @@
+project_id,project_name,client_name,entity,deal_type,quoted_price,planned_hours,offshore_rate,onsite_rate,planned_offshore_pct,start_date,planned_end_date,status
+PRJ-1001,Website Rebuild,Acme Retail,India,one-time,1800000,600,1400,4200,90,2026-01-05,2026-06-30,active
+PRJ-1002,Cloud Migration,Northwind Logistics,Singapore,one-time,3200000,900,1500,4500,60,2026-02-01,2026-07-15,active
+PRJ-1003,AI Support Copilot Build,Kestrel Bank,Singapore,one-time,5400000,1200,1500,4800,55,2026-01-15,2026-08-01,active
+PRJ-1004,Data Platform Modernization,Solis Energy,India,one-time,2600000,750,1400,4200,85,2026-03-01,2026-09-01,active
+PRJ-1005,Retainer - Growth Marketing,Acme Retail,India,recurring,600000,160,1400,4200,100,2026-01-05,2026-12-31,active
+PRJ-1006,ERP Integration,Trident Manufacturing,Singapore,one-time,4100000,1100,1500,4600,50,2026-01-20,2026-07-20,active
+PRJ-1007,Brand Site Refresh,Verdant Foods,India,one-time,950000,300,1400,4200,95,2026-02-10,2026-05-10,active
+PRJ-1008,Partner Co-Sell - CRM Rollout,Halberd Insurance,Singapore,one-time,2900000,,1500,4600,,2026-03-15,2026-08-15,active
